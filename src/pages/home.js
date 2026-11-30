@@ -5,7 +5,7 @@ import { escapeHtml } from "../utils.js";
 import { renderRecentRumbleCards, renderNewRumbleListings } from "../recent-rumble.js";
 
 export function renderHomePage(posts) {
-  const featuredVideoEmbedUrl = "https://www.youtube-nocookie.com/embed/oponIfu5L3Y";
+  const featuredVideoEmbedUrl = "https://www.youtube-nocookie.com/embed/lHnnwJ7NkRc";
 
   const pageContent = `
     <main class="editorial-home">
